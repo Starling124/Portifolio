@@ -1,0 +1,254 @@
+[
+  {
+    "title": "Administrando Banco de Dados",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/01-administrando-banco-de-dados.pdf",
+    "preview": "assets/previews/01-administrando-banco-de-dados.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "C++ Essentials 1",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/02-c-essentials-1.pdf",
+    "preview": "assets/previews/02-c-essentials-1.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "C++ Essentials 2",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/03-c-essentials-2.pdf",
+    "preview": "assets/previews/03-c-essentials-2.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Comunicação Escrita: Ortografia, Gramática e Texto",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/04-comunica-o-escrita-ortografia.pdf",
+    "preview": "assets/previews/04-comunica-o-escrita-ortografia.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Contabilidade Empresarial",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/05-contabilidade-empresarial.pdf",
+    "preview": "assets/previews/05-contabilidade-empresarial.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Crie um Site Simples Usando HTML, CSS e JavaScript",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/06-crie-um-site-simples-usando-html-css-e-javascript.pdf",
+    "preview": "assets/previews/06-crie-um-site-simples-usando-html-css-e-javascript.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "CSS Essentials",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/07-css-essentials.pdf",
+    "preview": "assets/previews/07-css-essentials.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Fotografias com Dispositivos Móveis",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/08-fotografias-com-dispositivos-m-veis.pdf",
+    "preview": "assets/previews/08-fotografias-com-dispositivos-m-veis.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "HTML Essentials",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/09-html-essentials.pdf",
+    "preview": "assets/previews/09-html-essentials.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "IA na Prática: Como Dados Bem Estruturados Fazem a Diferença",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/10-ia-na-pr-tica-como-dados.pdf",
+    "preview": "assets/previews/10-ia-na-pr-tica-como-dados.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Inteligência Artificial para Estudantes",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/11-intelig-ncia-artificial-para-estudantes.pdf",
+    "preview": "assets/previews/11-intelig-ncia-artificial-para-estudantes.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Introdução à Cibersegurança",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/12-introdu-o-a-ciberseguran-a.pdf",
+    "preview": "assets/previews/12-introdu-o-a-ciberseguran-a.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Introdução à Análise de Dados – Microsoft Power BI",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/13-introdu-o-an-lise-de-dados-microsoft.pdf",
+    "preview": "assets/previews/13-introdu-o-an-lise-de-dados-microsoft.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "JavaScript Essentials 1",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/14-javascript-essentials-1.pdf",
+    "preview": "assets/previews/14-javascript-essentials-1.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "JavaScript Essentials 2",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/15-javascript-essentials-2.pdf",
+    "preview": "assets/previews/15-javascript-essentials-2.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Linguagem de Programação Python – Básico",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/16-linguagem-de-programa-o-python-basico.pdf",
+    "preview": "assets/previews/16-linguagem-de-programa-o-python-basico.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft Excel 2016 – Avançado",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/17-microsoft-excel-2016-avan-ado.pdf",
+    "preview": "assets/previews/17-microsoft-excel-2016-avan-ado.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft Excel 2016 – Básico",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/18-microsoft-excel-2016-b-sico.pdf",
+    "preview": "assets/previews/18-microsoft-excel-2016-b-sico.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft Excel 2016 – Intermediário",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/19-microsoft-excel-2016-intermedi-rio.pdf",
+    "preview": "assets/previews/19-microsoft-excel-2016-intermedi-rio.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft PowerPoint 2016 – Avançado",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/20-microsoft-powerpoint-2016-avan-ado.pdf",
+    "preview": "assets/previews/20-microsoft-powerpoint-2016-avan-ado.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft PowerPoint 2016 – Básico",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/21-microsoft-powerpoint-2016-b-sico.pdf",
+    "preview": "assets/previews/21-microsoft-powerpoint-2016-b-sico.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft Word 2016 – Avançado",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/22-microsoft-word-2016-avan-ado.pdf",
+    "preview": "assets/previews/22-microsoft-word-2016-avan-ado.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft Word 2016 – Básico",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/23-microsoft-word-2016-b-sico.pdf",
+    "preview": "assets/previews/23-microsoft-word-2016-b-sico.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Microsoft Word 2016 – Intermediário",
+    "category": "Fundação Bradesco",
+    "issuer": "Fundação Bradesco — Escola Virtual",
+    "detail": "Curso complementar",
+    "file": "assets/certificados/24-microsoft-word-2016-intermedi-rio.pdf",
+    "preview": "assets/previews/24-microsoft-word-2016-intermedi-rio.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Python Essentials 1",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/25-python-essentials-1.pdf",
+    "preview": "assets/previews/25-python-essentials-1.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Python Essentials 2",
+    "category": "Cisco",
+    "issuer": "Cisco Networking Academy",
+    "detail": "Formação em tecnologia e desenvolvimento",
+    "file": "assets/certificados/26-python-essentials-2.pdf",
+    "preview": "assets/previews/26-python-essentials-2.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Aluno Monitor — Projeto BEEM 2026",
+    "category": "Reconhecimentos",
+    "issuer": "Secretaria da Educação do Estado de São Paulo",
+    "detail": "Projeto Aluno Monitor do BEEM 2026 · 640 horas",
+    "file": "assets/certificados/27-aluno-monitor-projeto-beem-2026.pdf",
+    "preview": "assets/previews/27-aluno-monitor-projeto-beem-2026.jpg",
+    "type": "PDF"
+  },
+  {
+    "title": "Ideathon Online 2026 — Participação",
+    "category": "Reconhecimentos",
+    "issuer": "Ideathon Online 2026",
+    "detail": "Certificado de participação",
+    "file": "assets/certificados/28-ideathon-online-2026-participa-o.jpg",
+    "preview": "assets/certificados/28-ideathon-online-2026-participa-o.jpg",
+    "type": "JPG"
+  }
+]
